@@ -1,0 +1,21 @@
+:root {
+  font-family: "Manrope", sans-serif;
+  color: #e9eee9;
+  background: #080b09;
+  font-synthesis: none;
+  --bg: #080b09;
+  --panel: rgba(18, 25, 20, .78);
+  --panel-strong: #111813;
+  --line: rgba(191, 255, 207, .12);
+  --muted: #8e9a91;
+  --text: #e9eee9;
+  --accent: #03df4c;
+  --accent-soft: #9dffb7;
+  --mono: "DM Mono", monospace;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: auto; }
+body { margin: 0; min-width: 320px; background: var(--bg); }
+a { color: inherit; text-decoration: none; }
+button, input, textarea, select { font: inherit; }
+::selection { color: #061009; background: var(--accent); }
