@@ -17,7 +17,7 @@ export default function Loader() {
         <div className="loader-logo"><span>SH</span><i /></div>
         <p>CREATING A DIGITAL EXPERIENCE</p>
         <div className="loader-track"><span style={{ width: `${progress}%` }} /></div>
-        <div className="loader-meta"><span>SYNTAX HEAL</span><strong>{String(progress).padStart(2, "0")}%</strong></div>
+        <div className="loader-meta"><span>ARIJIT.Dev</span><strong>{String(progress).padStart(2, "0")}%</strong></div>
       </div>
     </div>
   );

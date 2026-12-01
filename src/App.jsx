@@ -33,7 +33,7 @@ export default function App() {
         <header className="topbar">
           <a className="brand" href="#home" onClick={closeMenu} aria-label="Syntax Heal home">
             <span className="brand-mark"><Code2 size={19} /></span>
-            <span><strong>syntax<span>heal.</span></strong><small>DESIGN / DEVELOP</small></span>
+            <span><strong>ARIJIT<span>.DEV</span></strong><small>DESIGN / DEVELOP</small></span>
           </a>
           <button className="menu-toggle" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle navigation">
             {menuOpen ? <X /> : <Menu />}
